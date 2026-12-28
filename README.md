@@ -1,6 +1,6 @@
 # Agent Skill Quality Review
 
-![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square&logo=open-source-initiative) 
+![License](https://img.shields.io/badge/License-MITNC--1.1-red?style=flat-square) 
 ![Frameworks](https://img.shields.io/badge/Frameworks-Claude_Qoder_LangChain_AutoGen-teal?style=flat-square&logo=langchain)
 
 > ✅ **Multi-Agent Framework Compatible**: Claude Code Skills, Qoder Skills, LangChain Tools, AutoGen Agents and other LLM applications  
@@ -259,4 +259,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-Apache License 2.0 - see [LICENSE](LICENSE).
+MIT + No Capture License (MITNC-1.1) - see [LICENSE](LICENSE).

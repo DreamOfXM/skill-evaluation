@@ -1,6 +1,6 @@
 # 技能评估框架
 
-![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square&logo=open-source-initiative)  
+![License](https://img.shields.io/badge/License-MITNC--1.1-red?style=flat-square)  
 ![Supported Frameworks](https://img.shields.io/badge/Frameworks-Claude_Qoder_LangChain_AutoGen-teal?style=flat-square&logo=langchain)
 
 > 评估 agent skill 写作质量的框架 — 它评什么，不评什么。
@@ -287,4 +287,4 @@ skill-evaluation/
 
 ## 许可证
 
-Apache License 2.0 - 详见 [LICENSE](LICENSE)。
+MIT + No Capture License (MITNC-1.1) - 详见 [LICENSE](LICENSE)。
